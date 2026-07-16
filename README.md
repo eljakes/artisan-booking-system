@@ -1,0 +1,1 @@
+This is an artisan booking system for FixAm that will enable clients to register, view a list of artisans, create booking and update booking status
